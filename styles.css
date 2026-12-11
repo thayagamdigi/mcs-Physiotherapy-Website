@@ -1,0 +1,16 @@
+:root{--bg:#fff7f9;--card:#fff;--ink:#3d1226;--mut:#75505f;--brand:#a8245c;--soft:#fde4ed}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}h1{font-size:clamp(2.3rem,6vw,4rem)}h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:18px}
+p{color:var(--mut);margin:12px 0}a{color:var(--brand)}img{max-width:100%;height:auto}
+.wrap{width:min(1100px,100% - 36px);margin:auto}section{padding:52px 0}.soft,.hero{background:var(--soft)}
+header{position:sticky;top:0;background:var(--bg);z-index:5}.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font-size:1.2rem;text-decoration:none}nav{display:none;width:100%}nav.open{display:grid;padding-bottom:12px}nav a{padding:8px 0;text-decoration:none;color:var(--ink)}nav a[aria-current]{color:var(--brand);font-weight:600}
+.menu{border:0;background:none;color:var(--ink);padding:10px}
+.grid,.split{display:grid;gap:22px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.card{background:var(--card);border-radius:20px;padding:26px}.card svg{color:var(--brand)}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--brand);color:#fff;border:2px solid var(--brand);border-radius:12px;padding:12px 22px;font:600 1rem 'Instrument Sans',sans-serif;text-decoration:none;cursor:pointer}.line{background:transparent;color:var(--brand)}
+label{display:block;margin-bottom:12px;font-weight:600}input,select{display:block;width:100%;padding:12px;border:1px solid var(--mut);border-radius:10px;font:inherit}
+blockquote{font-size:1.5rem}details{padding:14px 0;border-bottom:1px solid var(--mut)}footer{padding:40px 0;background:var(--card)}
+.dock{position:fixed;inset:auto 0 0;display:flex;gap:10px;padding:10px;background:var(--card)}.dock .btn{flex:1}
+@media(min-width:760px){.split{grid-template-columns:1fr 1fr;align-items:center}}
+@media(min-width:900px){nav{display:flex;gap:26px;width:auto}nav.open{display:flex;padding:0}.menu,.dock{display:none}body{padding:0}}
