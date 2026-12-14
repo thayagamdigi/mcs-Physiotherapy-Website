@@ -20,8 +20,8 @@
 .image-caption{margin:8px 0 0;color:var(--muted);font-size:.82rem}
 @media(max-width:700px){.hero-art{min-height:0}.hero-art img{min-height:0;max-height:none;aspect-ratio:4/3}}
 
-/* Full-width Pexels physiotherapy hero photography */
-.hero-photo{position:relative;isolation:isolate;min-height:620px;display:flex;align-items:center;padding:104px 0 86px;background-image:linear-gradient(90deg,rgba(8,29,52,.88) 0%,rgba(8,29,52,.76) 43%,rgba(8,29,52,.28) 100%),url("https://images.pexels.com/photos/20860582/pexels-photo-20860582.jpeg?auto=compress&cs=tinysrgb&w=2000");background-size:cover;background-position:center 42%;background-repeat:no-repeat}
+/* Full-width physiotherapy hero photography */
+.hero-photo{position:relative;isolation:isolate;min-height:620px;display:flex;align-items:center;padding:104px 0 86px;background-image:linear-gradient(90deg,rgba(8,29,52,.88) 0%,rgba(8,29,52,.76) 43%,rgba(8,29,52,.28) 100%),url("https://images.pexels.com/photos/5793792/pexels-photo-5793792.jpeg?auto=compress&cs=tinysrgb&w=2000");background-size:cover;background-position:center 42%;background-repeat:no-repeat}
 .hero-photo .hero-content{position:relative;z-index:1;max-width:1160px;width:min(1160px,calc(100% - 40px));margin-inline:auto}
 .hero-photo .hero-content>div,.hero-photo .hero-content>h1,.hero-photo .hero-content>p{max-width:690px}
 .hero-photo .eyebrow{color:#b9eeee}
@@ -33,4 +33,4 @@
 .hero-photo .trust-line strong{color:#fff}
 .hero-photo-credit{margin:24px 0 0;font-size:.78rem;color:rgba(255,255,255,.72)}
 .hero-photo-credit a{color:#fff;text-decoration:underline}
-@media(max-width:700px){.hero-photo{min-height:640px;padding:78px 0 76px;background-image:linear-gradient(90deg,rgba(8,29,52,.82),rgba(8,29,52,.64)),url("https://images.pexels.com/photos/20860582/pexels-photo-20860582.jpeg?auto=compress&cs=tinysrgb&w=1200");background-position:58% center}.hero-photo .hero-content{width:min(100% - 30px,560px)}.hero-photo h1{font-size:clamp(2.4rem,11vw,3.5rem)}.hero-photo .hero-copy{font-size:1rem}.hero-photo .hero-actions .btn{width:100%}}
+@media(max-width:700px){.hero-photo{min-height:640px;padding:78px 0 76px;background-image:linear-gradient(90deg,rgba(8,29,52,.82),rgba(8,29,52,.64)),url("https://images.pexels.com/photos/5793792/pexels-photo-5793792.jpeg?auto=compress&cs=tinysrgb&w=1200");background-position:58% center}.hero-photo .hero-content{width:min(100% - 30px,560px)}.hero-photo h1{font-size:clamp(2.4rem,11vw,3.5rem)}.hero-photo .hero-copy{font-size:1rem}.hero-photo .hero-actions .btn{width:100%}}
