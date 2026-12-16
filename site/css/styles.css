@@ -42,4 +42,4 @@
 
 /* Clinic owner portrait sized to the profile image column */
 .profile-photo{display:block;width:220px;max-width:100%;height:220px;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:22px;justify-self:start}
-@media(max-width:700px){.profile-photo{width:150px;height:150px}}
+@media(max-width:700px){.profile-photo{width:150px;height:150px;margin-inline:auto}}
