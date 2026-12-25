@@ -1,0 +1,8 @@
+{
+  "name": "mcs-physiotherapy-website",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
