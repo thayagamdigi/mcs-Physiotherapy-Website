@@ -22,3 +22,7 @@ if(appointmentForm){appointmentForm.addEventListener("submit",event=>{event.prev
 "",
 "Please contact me to confirm the appointment."
 ].join("\n");const url="https://wa.me/919790850849?text="+encodeURIComponent(message);window.open(url,"_blank","noopener,noreferrer");});}
+
+
+/* Premium, restrained scroll-reveal motion; gracefully disabled for reduced-motion users. */
+(()=>{const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(reduce||!("IntersectionObserver" in window))return;const targets=document.querySelectorAll(".section-head,.card,.profile-panel,.highlight,.review-card,.area-group,.form-card,.info-panel,.about-photo");if(!targets.length)return;document.documentElement.classList.add("js-reveal-ready");targets.forEach((el,index)=>{el.classList.add("reveal-on-scroll");if(el.classList.contains("card"))el.classList.add("reveal-delay-"+(index%4));});const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}});},{threshold:.12,rootMargin:"0px 0px -35px 0px"});targets.forEach(el=>observer.observe(el));})();
