@@ -497,3 +497,10 @@ section{padding:92px 0}
 @media(prefers-reduced-motion:reduce){
   .hero-photo:before{animation:none!important}
 }
+
+
+/* Signature champagne-gold hero orbit accents */
+@media (min-width:701px){
+  .hero-orbit-one{border-color:rgba(198,165,107,.34)!important;}
+  .hero-orbit-two{border-color:rgba(198,165,107,.20)!important;}
+}
