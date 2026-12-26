@@ -114,3 +114,67 @@ section:not(.hero):nth-of-type(even){background-image:radial-gradient(ellipse at
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
  .js-reveal-ready .reveal-on-scroll{opacity:1;transform:none}
 }
+
+
+/* === Signature redesign: confident, editorial healthcare experience === */
+.hero-photo{min-height:690px;padding:88px 0 78px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 8% 12%,#e3f6f2 0,transparent 35%),linear-gradient(115deg,#f7fbfc 0%,#edf7f6 58%,#e4f2f0 100%);}
+.hero-photo:before{content:"";position:absolute;z-index:0;right:3.5%;top:8%;width:43%;height:82%;border-radius:34% 18% 30% 18% / 22% 24% 34% 28%;background:linear-gradient(180deg,rgba(8,37,58,.04),rgba(8,37,58,.18)),url("https://images.pexels.com/photos/5793792/pexels-photo-5793792.jpeg?auto=compress&cs=tinysrgb&w=1600") center/cover no-repeat;box-shadow:0 34px 80px rgba(16,43,78,.20);animation:heroFloat 8s ease-in-out infinite;}
+.hero-photo:after{content:"";position:absolute;z-index:0;right:1.5%;top:5%;width:48%;height:88%;border:1px solid rgba(8,127,131,.17);border-radius:32% 18% 28% 18% / 22% 24% 34% 28%;pointer-events:none}
+.hero-photo .hero-content{z-index:1;width:min(1160px,calc(100% - 40px));max-width:1160px;margin-inline:auto;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:30px;min-height:510px}
+.hero-copy-column{max-width:620px;padding:24px 0}
+.hero-photo .eyebrow{display:inline-flex;padding:9px 15px;border:1px solid rgba(8,127,131,.16);border-radius:999px;background:rgba(255,255,255,.76);color:#087f83;letter-spacing:.08em;font-size:.72rem}
+.hero-photo h1{color:#102b4e;font-size:clamp(3.3rem,5.5vw,5.4rem);line-height:.99;letter-spacing:-.075em;margin:24px 0 22px;text-shadow:none}
+.hero-photo h1 span{color:#087f83}
+.hero-photo .hero-copy{max-width:540px;color:#52677c;font-size:1.12rem;line-height:1.8}
+.hero-photo .hero-actions{gap:12px;margin:30px 0 24px}
+.hero-photo .hero-actions .btn{min-height:56px;padding-inline:23px}
+.hero-photo .btn-outline{color:#102b4e;background:rgba(255,255,255,.7);border:1px solid rgba(16,43,78,.18)}
+.hero-assurances{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:25px;color:#41586d;font-size:.84rem;font-weight:650}
+.hero-assurances span{display:inline-flex;align-items:center;gap:7px}
+.hero-assurances b{display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#d9f2eb;color:#087f83;font-size:.75rem}
+.hero-visual{position:relative;min-height:480px}
+.hero-visual-note{position:absolute;left:-28px;bottom:32px;display:flex;align-items:center;gap:12px;padding:17px 22px;border:1px solid rgba(255,255,255,.9);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:0 18px 45px rgba(16,43,78,.16);backdrop-filter:blur(12px);animation:noteFloat 5s ease-in-out infinite}
+.note-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#e2f6f1;color:#087f83;font-size:1.35rem}
+.hero-visual-note strong,.hero-visual-note small{display:block}
+.hero-visual-note strong{color:#102b4e;font-size:.95rem}
+.hero-visual-note small{color:#61748a;font-size:.78rem;margin-top:2px}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(.4deg)}}
+@keyframes noteFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+section{padding:88px 0}
+.section-head{max-width:760px;margin-bottom:44px}
+.section-head h2,.content h2{font-size:clamp(2.2rem,4vw,3.35rem)}
+.card{padding:30px;min-height:225px}
+.card-icon{width:54px;height:54px;font-size:1.45rem}
+.profile-panel{padding:38px;gap:42px}
+.profile-photo{width:250px;height:250px}
+.review-track{padding:12px 5px 28px}
+.review-card{min-height:220px;padding:28px}
+.nearby-areas{background:linear-gradient(135deg,#f2f8fa,#eaf6f3)}
+.site-footer{padding-top:60px}
+@media(max-width:900px){
+ .hero-photo{min-height:620px;padding:65px 0}
+ .hero-photo .hero-content{grid-template-columns:1fr .8fr;gap:12px}
+ .hero-photo:before{right:1%;width:42%;height:76%;top:12%}
+ .hero-photo:after{right:-2%;width:47%;height:82%;top:9%}
+ .hero-photo h1{font-size:clamp(2.8rem,6vw,4rem)}
+ .hero-visual{min-height:400px}
+ .hero-visual-note{left:-20px;bottom:20px}
+}
+@media(max-width:700px){
+ .hero-photo{min-height:0;padding:54px 0 45px;background:linear-gradient(145deg,#f4fafb,#e9f6f3)}
+ .hero-photo:before{position:relative;display:block;right:auto;top:auto;width:calc(100% - 30px);height:270px;margin:0 auto 28px;border-radius:26px;background-position:center 38%;animation:none}
+ .hero-photo:after{display:none}
+ .hero-photo .hero-content{display:flex;flex-direction:column;align-items:stretch;gap:0;width:min(100% - 30px,560px);min-height:0}
+ .hero-copy-column{padding:0}
+ .hero-photo h1{font-size:clamp(2.85rem,13vw,4rem);margin:19px 0 16px;line-height:1}
+ .hero-photo .hero-copy{font-size:1rem;line-height:1.7}
+ .hero-photo .hero-actions{margin:23px 0 17px}
+ .hero-photo .hero-actions .btn{width:100%;min-height:53px}
+ .hero-assurances{gap:9px 14px;font-size:.78rem}
+ .hero-visual{display:none}
+ section{padding:62px 0}
+ .card{min-height:0;padding:25px}
+ .profile-panel{padding:24px;gap:22px}
+ .profile-photo{width:210px;height:210px}
+}
+@media(prefers-reduced-motion:reduce){.hero-photo:before,.hero-visual-note{animation:none}}
