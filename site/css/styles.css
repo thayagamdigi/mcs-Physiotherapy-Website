@@ -178,3 +178,108 @@ section{padding:88px 0}
  .profile-photo{width:210px;height:210px}
 }
 @media(prefers-reduced-motion:reduce){.hero-photo:before,.hero-visual-note{animation:none}}
+
+
+/* Mobile hero alignment fix: image banner first, then a clean single-column content stack */
+@media (max-width:700px){
+  .hero-photo{
+    display:block!important;
+    position:relative;
+    box-sizing:border-box;
+    width:100%;
+    min-height:0!important;
+    padding:258px 0 42px!important;
+    overflow:hidden;
+    background:linear-gradient(145deg,#f4fafb 0%,#e9f6f3 100%)!important;
+  }
+  .hero-photo:before{
+    content:"";
+    position:absolute!important;
+    display:block!important;
+    top:16px!important;
+    left:15px!important;
+    right:15px!important;
+    width:auto!important;
+    height:220px!important;
+    margin:0!important;
+    border-radius:22px!important;
+    background:linear-gradient(180deg,rgba(8,37,58,.02),rgba(8,37,58,.12)),url("https://images.pexels.com/photos/5793792/pexels-photo-5793792.jpeg?auto=compress&cs=tinysrgb&w=1200") center 38%/cover no-repeat!important;
+    box-shadow:0 16px 38px rgba(16,43,78,.15)!important;
+    animation:none!important;
+  }
+  .hero-photo:after{display:none!important}
+  .hero-photo .hero-content{
+    display:block!important;
+    box-sizing:border-box;
+    width:calc(100% - 36px)!important;
+    max-width:520px!important;
+    min-height:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+  }
+  .hero-copy-column{
+    display:block;
+    width:100%;
+    max-width:none!important;
+    min-width:0;
+    padding:0!important;
+    margin:0!important;
+  }
+  .hero-photo .eyebrow{
+    max-width:100%;
+    box-sizing:border-box;
+    white-space:normal;
+    line-height:1.45;
+    font-size:.68rem;
+  }
+  .hero-photo h1{
+    max-width:100%;
+    font-size:clamp(2.65rem,11.5vw,3.55rem)!important;
+    line-height:1.02!important;
+    letter-spacing:-.065em!important;
+    overflow-wrap:normal;
+    margin:18px 0 15px!important;
+  }
+  .hero-photo .hero-copy{
+    max-width:100%!important;
+    margin:0!important;
+    font-size:1rem!important;
+    line-height:1.68!important;
+  }
+  .hero-photo .hero-actions{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    width:100%;
+    gap:11px!important;
+    margin:22px 0 16px!important;
+  }
+  .hero-photo .hero-actions .btn{
+    display:flex;
+    box-sizing:border-box;
+    align-items:center;
+    justify-content:center;
+    width:100%!important;
+    max-width:100%;
+    min-height:52px!important;
+    margin:0!important;
+    white-space:normal;
+    text-align:center;
+  }
+  .hero-assurances{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px!important;
+    margin:19px 0 0!important;
+    font-size:.82rem!important;
+    line-height:1.4;
+  }
+  .hero-visual{display:none!important}
+}
+@media (max-width:380px){
+  .hero-photo{padding-top:244px!important}
+  .hero-photo:before{height:206px!important}
+  .hero-photo .hero-content{width:calc(100% - 30px)!important}
+  .hero-photo h1{font-size:2.55rem!important}
+}
